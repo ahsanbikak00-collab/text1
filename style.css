@@ -1,0 +1,7 @@
+@font-face {
+    font-family: ali;
+    src: url(./PlaywriteDEGrundGuides-Regular.ttf);
+}
+.abc{font-family:ali ;}
+.yz{text-align: center }
+.yz{text-transform: capitalize;font-weight: 700; text-shadow: 0cqi; font-size: xx-large;word-spacing:  10px;}
